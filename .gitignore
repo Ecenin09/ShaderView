@@ -1,0 +1,17 @@
+﻿# Build artifacts
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+Makefile
+cmake_install.cmake
+*.vcxproj*
+*.sln
+.vs/
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# IDE
+.vscode/
